@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heroes of Song: Epic martial art</title>
+<meta name="description" content="A 2D fighting game of heroes from epic poetry, each drawn in the art of their own tradition. In development.">
+<link rel="canonical" href="https://heroesofsong.com/">
+<link rel="icon" type="image/png" sizes="48x48" href="media/icon-48.png">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<meta name="theme-color" content="#171411">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heroesofsong.com/">
+<meta property="og:title" content="Heroes of Song">
+<meta property="og:description" content="Epic martial art. A 2D fighting game of heroes from epic poetry, each drawn in the art of their own tradition.">
+<meta property="og:image" content="https://heroesofsong.com/media/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gilgamesh lunges with axe and dagger and Achilles stops him on his shield. Below them: Heroes of Song, epic martial art.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --ground: #171411; --ink: #ece6da; --dim: #aaa294; --clay: #c46a3a; --black: #17110d; --lapis: #2f5d9e; --focus: #f0cf6a; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: var(--ground); color: var(--ink); font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; line-height: 1.5; }
+  /* Two traditions on one line: the vase's key pattern and the glazed wall's rosettes. */
+  .band { flex: none; display: flex; height: 30px; }
+  .band span { flex: 1; background-repeat: repeat-x; background-position: center; }
+  .key { background-color: var(--clay); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cpath d='M0 24H30M3 24V6H27V18H15V12' fill='none' stroke='%2317110d' stroke-width='3'/%3E%3C/svg%3E"); }
+  .rosettes { background-color: var(--lapis); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='30'%3E%3Cg fill='%23f2eedd' transform='translate(22 15)'%3E%3Ccircle cx='6' r='3.6'/%3E%3Ccircle cx='4.24' cy='4.24' r='3.6'/%3E%3Ccircle cy='6' r='3.6'/%3E%3Ccircle cx='-4.24' cy='4.24' r='3.6'/%3E%3Ccircle cx='-6' r='3.6'/%3E%3Ccircle cx='-4.24' cy='-4.24' r='3.6'/%3E%3Ccircle cy='-6' r='3.6'/%3E%3Ccircle cx='4.24' cy='-4.24' r='3.6'/%3E%3C/g%3E%3Ccircle cx='22' cy='15' r='3.4' fill='%23e2b850'/%3E%3C/svg%3E"); }
+  main { flex: 1; width: 100%; max-width: 1120px; margin: 0 auto; padding: clamp(24px, 4.5vh, 52px) 20px 40px; text-align: center; }
+  h1 { margin: 0; font-size: clamp(1.75rem, 6.6vw, 3.9rem); line-height: 1.1; font-weight: 700; letter-spacing: .13em; margin-right: -.13em; text-transform: uppercase; }
+  .tag { margin: .35em 0 0; font-size: clamp(1.15rem, 2.6vw, 1.6rem); font-style: italic; }
+  figure { margin: clamp(20px, 3.4vh, 36px) auto 0; width: min(100%, max(300px, calc((100svh - 330px) * 16 / 9))); }
+  video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--clay); }
+  figcaption { margin-top: 10px; color: var(--dim); font-size: 1rem; }
+  .what { max-width: 34em; margin: clamp(20px, 3.4vh, 34px) auto 0; font-size: clamp(1.1rem, 2.2vw, 1.3rem); text-wrap: balance; }
+  .state { margin: .7em 0 0; color: var(--dim); }
+  footer { padding: 0 20px 22px; text-align: center; color: var(--dim); font-size: .9rem; }
+  a { color: var(--ink); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="key"></span><span class="rosettes"></span></div>
+<main>
+  <h1>Heroes of Song</h1>
+  <p class="tag">Epic martial art.</p>
+  <figure>
+    <video controls playsinline preload="metadata" poster="media/poster.jpg" width="1280" height="720" aria-label="Trailer: Achilles and Gilgamesh fight. No speech; lyre, drum and the sounds of the fight.">
+      <source src="media/trailer.webm" type='video/webm; codecs="vp9, opus"'>
+      <source src="media/trailer.mp4" type="video/mp4">
+      <a href="media/trailer.mp4">Watch the trailer</a>
+    </video>
+    <figcaption>Achilles meets Gilgamesh. 22 seconds, with sound.</figcaption>
+  </figure>
+  <p class="what">A 2D fighting game of heroes from epic poetry, each drawn in the art of their own tradition.</p>
+  <p class="state">In development.</p>
+</main>
+<footer>© 2026 Heroes of Song. All rights reserved.</footer>
+</body>
+</html>
